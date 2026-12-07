@@ -1,0 +1,22 @@
+{
+  "name": "zomato",
+  "version": "1.0.0",
+  "description": "Zomato - Food Delivery Application",
+  "main": "app/app.py",
+  "scripts": {
+    "dev": "cd app && python app.py",
+    "serve": "cd frontend && python -m http.server 8000",
+    "test": "pytest tests/",
+    "lint": "pylint app/app.py",
+    "start": "cd app && python app.py"
+  },
+  "keywords": [
+    "zomato",
+    "food",
+    "delivery",
+    "restaurant"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}

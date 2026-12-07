@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomato - Food Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">🍔 Zomato</h1>
+            <nav class="nav">
+                <a href="#restaurants">Restaurants</a>
+                <a href="#orders">Orders</a>
+                <a href="#about">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Hungry? Order from your favorite restaurants</h2>
+            <p>Fast delivery • Fresh food • Best prices</p>
+        </div>
+    </section>
+
+    <section id="restaurants" class="restaurants-section">
+        <div class="container">
+            <h2>Featured Restaurants</h2>
+            <div id="restaurants-list" class="restaurants-grid">
+                <!-- Restaurants will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <section id="orders" class="orders-section">
+        <div class="container">
+            <h2>Your Orders</h2>
+            <div id="orders-list" class="orders-list">
+                <p>No orders yet</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About Zomato</h2>
+            <p>Zomato is a food delivery platform where you can order from your favorite restaurants and get food delivered to your doorstep.</p>
+            <p><strong>API Status:</strong> <span id="api-status" class="status">Checking...</span></p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Zomato. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

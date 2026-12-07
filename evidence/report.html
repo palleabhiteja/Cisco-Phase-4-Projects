@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>NetPulse Capstone Screenshot Evidence</title>
+    <style>
+        @page { size: Letter portrait; margin: 0.45in; }
+        * { box-sizing: border-box; }
+        body { margin: 0; color: #172d40; font-family: Arial, sans-serif; }
+        .evidence-page { min-height: 10.1in; page-break-after: always; display: flex; flex-direction: column; }
+        .evidence-page:last-child { page-break-after: auto; }
+        header { border-bottom: 2px solid #176f9f; padding: 0 0 10px; margin-bottom: 16px; }
+        .eyebrow { margin: 0 0 5px; color: #176f9f; font-size: 9px; font-weight: 700; letter-spacing: 1.2px; }
+        h1 { margin: 0; font: 24px Georgia, serif; }
+        .caption { margin: 0 0 12px; color: #526878; font-size: 11px; }
+        img { display: block; width: 100%; max-height: 8.65in; object-fit: contain; object-position: top center; }
+        footer { margin-top: auto; border-top: 1px solid #dce5e9; padding-top: 8px; color: #71818c; font-size: 9px; }
+        @media screen {
+            body { max-width: 8.5in; margin: 24px auto; background: #e9eff1; }
+            .evidence-page { margin: 0 auto 24px; padding: 0.45in; background: white; box-shadow: 0 2px 12px #172d4020; }
+        }
+    </style>
+</head>
+<body>
+    <section class="evidence-page">
+        <header>
+            <p class="eyebrow">NETPULSE | CAPSTONE HANDS-ON 8</p>
+            <h1>Dashboard overview</h1>
+        </header>
+        <p class="caption">Seeded database totals: 15 devices, 11 online, 4 offline, 5 locations.</p>
+        <img src="dashboard.png" alt="NetPulse dashboard showing 15 total devices, 11 online, 4 offline, and 5 locations">
+        <footer>Local Django application | http://127.0.0.1:8085/ | 7 December 2026</footer>
+    </section>
+    <section class="evidence-page">
+        <header>
+            <p class="eyebrow">NETPULSE | CAPSTONE HANDS-ON 8</p>
+            <h1>Device inventory</h1>
+        </header>
+        <p class="caption">All 15 seeded devices with ID, name, type, IP, status, location, and creation date.</p>
+        <img src="inventory.png" alt="NetPulse inventory table showing all 15 seeded devices">
+        <footer>Inventory route | http://127.0.0.1:8085/devices/ | 7 December 2026</footer>
+    </section>
+    <section class="evidence-page">
+        <header>
+            <p class="eyebrow">NETPULSE | CAPSTONE HANDS-ON 8</p>
+            <h1>Combined inventory filters</h1>
+        </header>
+        <p class="caption">Device type Switch and status Offline return one matching device.</p>
+        <img src="filters-switch-offline.png" alt="Inventory filtered to offline switches, showing the Coimbatore Access Switch">
+        <footer>Filtered route | /devices/?device_type=Switch&amp;status=Offline | 7 December 2026</footer>
+    </section>
+</body>
+</html>

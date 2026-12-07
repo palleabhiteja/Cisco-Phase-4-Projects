@@ -1,0 +1,101 @@
+
+🍔 ZOMATO - RESTAURANT DELIVERY APPLICATION 🍔
+================================================
+
+✅ APPLICATION IS NOW RUNNING!
+
+🌐 ACCESS POINTS:
+-----------------
+Frontend:  http://localhost:8000
+Backend:   http://localhost:5000/api
+
+📊 SAMPLE DATA LOADED:
+----------------------
+✓ Burger Palace (American) - Rating: 4.5⭐
+✓ Spice Garden (Indian) - Rating: 4.7⭐
+✓ Pasta House (Italian) - Rating: 4.4⭐
+
+🚀 RUNNING SERVICES:
+-------------------
+✓ Backend API Server: http://localhost:5000
+✓ Frontend Web Server: http://localhost:8000
+✓ Database: SQLite (zomato.db)
+
+📱 HOW TO USE:
+--------------
+1. Open http://localhost:8000 in your browser
+2. Browse featured restaurants
+3. Click "Order Now" to place an order
+4. Check order status in real-time
+5. Use API endpoints for backend testing
+
+🔧 TEST THE API:
+----------------
+# Check API health
+curl http://localhost:5000/api/health
+
+# Get all restaurants
+curl http://localhost:5000/api/restaurants
+
+# Get restaurant menu
+curl http://localhost:5000/api/restaurants/1/menu
+
+📦 PROJECT STRUCTURE:
+--------------------
+Restaurant/
+├── app/                 # Flask Backend
+│   ├── app.py          # Main application
+│   └── __init__.py
+├── frontend/            # Frontend Web App
+│   ├── index.html      # Main page
+│   ├── style.css       # Styling
+│   └── app.js          # JavaScript logic
+├── tests/               # Test suite
+├── knowledge_base/      # Documentation
+├── README.md           # Full documentation
+├── QUICKSTART.md       # Quick start guide
+└── requirements.txt    # Dependencies
+
+✨ FEATURES:
+-----------
+✓ Browse restaurants
+✓ View menus and prices
+✓ Place orders
+✓ Track order status
+✓ RESTful API
+✓ Responsive design
+✓ CORS enabled
+✓ SQLite database
+
+🛑 TO STOP THE APPLICATION:
+----------------------------
+# Kill backend (port 5000)
+lsof -ti:5000 | xargs kill -9
+
+# Kill frontend (port 8000)
+lsof -ti:8000 | xargs kill -9
+
+📝 TO RESTART:
+--------------
+Terminal 1 (Backend):
+  cd /Users/papalle/Desktop/Restaurant/app
+  python3 app.py
+
+Terminal 2 (Frontend):
+  cd /Users/papalle/Desktop/Restaurant/frontend
+  python3 -m http.server 8000
+
+🧪 TO RUN TESTS:
+----------------
+cd /Users/papalle/Desktop/Restaurant
+pytest tests/
+
+📚 FOR MORE INFO:
+-----------------
+See README.md for detailed documentation
+See QUICKSTART.md for quick reference
+
+================================================
+Happy Ordering with Zomato! 🍕🍜🍱
+================================================
+
